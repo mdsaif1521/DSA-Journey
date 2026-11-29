@@ -1,11 +1,18 @@
 #include<bits/stdc++.h>
 using namespace std;
-int main(){
-   for (int i =0; i<4; i++){
-        for (int j=0; j<4; j++){
+void printpattern(int n){
+    for(int i=0;i<n;i++)
+    {
+        for(int j=1;j<i;j++)
+        {
             cout<<"*";
         }
-     cout << endl;
-   }
+        cout<<endl;
+    }
+}
+int main(){
+   int n;
+    cin>>n;
+    printpattern(n);
 
 }
