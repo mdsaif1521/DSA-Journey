@@ -3,9 +3,9 @@ using namespace std;
 void printpattern(int n){
     for(int i=0;i<n;i++)
     {
-        for(int j=1;j<i;j++)
+        for(int j=1;j<=n;j++)
         {
-            cout<<"*";
+            cout<<"* ";
         }
         cout<<endl;
     }
